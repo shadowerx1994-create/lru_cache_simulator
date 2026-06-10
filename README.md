@@ -256,5 +256,3 @@ This project is intentionally implemented without using `OrderedDict` so that th
 
 This project is intended for learning and portfolio demonstration purposes.
 
-You may add an open-source license such as the MIT License if you plan to make the repository public.
-
